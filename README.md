@@ -1,34 +1,44 @@
 <div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=210&text=IGOR%20SILVA&fontAlignY=36&desc=Cloud%20%2B%20Infrastructure%20%7C%20Technical%20Trainer&descAlignY=57&color=0:020617,50:111827,100:581c87&fontColor=67e8f9&animation=twinkling" alt="Igor Silva - Cloud and Infrastructure Engineer" />
+</div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=Igor%20Silva&fontAlignY=38&desc=Cloud%20%26%20Infrastructure%20%7C%20Technical%20Trainer&descAlignY=58&color=0:0f172a,100:2563eb&fontColor=ffffff&animation=fadeIn" alt="Igor Silva - Cloud and Infrastructure Engineer" />
+<div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/igor-silva-902791b7/)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GuinhoB)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/igor-silva-902791b7/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-020617?style=flat-square&logo=github&logoColor=67e8f9)](https://github.com/GuinhoB)
+![Location](https://img.shields.io/badge/Brazil-Remote%20%2F%20On--site-581c87?style=flat-square&logo=googlemaps&logoColor=white)
+![Languages](https://img.shields.io/badge/PT%20%2B%20EN-Bilingual-0891b2?style=flat-square&logo=translate&logoColor=white)
 
 </div>
 
 ```text
-$ whoami
-Igor Silva  /  Cloud & Infrastructure Engineer  /  Technical Trainer  /  Brazil
-
-$ current_focus
-[■■■■■■■■■■■■■■■■] Azure infrastructure and cloud operations
-[■■■■■■■■■■■■■■■■] AWS and Microsoft technical training
-[■■■■■■■■■■■■■■■■] AI, automation, and cloud architecture
+┌──[guinho@cloud-terminal]──[/profile/igor-silva]──────────────
+│
+│  $ whoami
+│  cloud engineer // infrastructure specialist // technical trainer
+│
+│  $ cat current.objectives
+│  [████████████████████] azure infrastructure + operations
+│  [████████████████████] aws + microsoft technical training
+│  [████████████████████] ai, automation + cloud architecture
+│
+└──────────────────────────────────────────────────────────────
 ```
 
-## `> profile`
+## `<profile.execute />`
 
-Cloud and infrastructure professional focused on building secure, scalable, and efficient environments across Azure and AWS.
+> Cloud and infrastructure professional focused on building secure, scalable, and efficient environments across **Azure** and **AWS**.
 
 I combine hands-on engineering experience with technical training, helping people and organizations understand complex cloud, networking, security, and AI concepts through practical learning.
 
-- **Engineering:** Azure IaaS/PaaS, AKS, cloud networking, IaC, monitoring, and ITSM
-- **Training:** AWS Academy, Azure fundamentals and advanced certifications
-- **Customer experience:** Architecture guidance, cloud adoption, customer success, and trusted advisory
-- **Languages:** Portuguese and native/bilingual English
+```diff
++ Engineering  → Azure IaaS/PaaS, AKS, networking, IaC, monitoring and ITSM
++ Training     → AWS Academy, Azure fundamentals and advanced certification paths
++ Advisory     → Architecture guidance, cloud adoption and customer success
++ Communication→ Portuguese and native/bilingual English
+```
 
-## `> core-expertise`
+## `<tech.stack />`
 
 <div align="center">
 
@@ -37,67 +47,99 @@ I combine hands-on engineering experience with technical training, helping peopl
 ![AKS](https://img.shields.io/badge/AKS-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Windows Server](https://img.shields.io/badge/Windows%20Server-0078D4?style=for-the-badge&logo=windows&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=111827)
+![Windows Server](https://img.shields.io/badge/Windows_Server-0078D4?style=for-the-badge&logo=windows&logoColor=white)
 
 </div>
 
-**Cloud infrastructure**: Azure, AWS, AKS, virtual networks, hybrid connectivity, load balancing, and firewalls
+| `INFRASTRUCTURE` | `OPERATIONS` | `AUTOMATION` | `EDUCATION` |
+| :--- | :--- | :--- | :--- |
+| Azure / AWS / AKS | Linux / Windows Server | Terraform / Azure CLI | Cloud fundamentals |
+| Virtual networks | IIS / NGINX | PowerShell / YAML | Networking / Security |
+| Hybrid connectivity | Backup / Recovery | CI/CD pipelines | Databases / AI |
+| Load balancing / Firewalls | Incident / SLA / ITSM | Infrastructure lifecycle | Certification preparation |
 
-**Operations**: Linux and Windows Server, IIS, NGINX, backup and recovery, incident management, SLAs, and ITSM
+## `<career.log />`
 
-**Automation**: Terraform, Azure CLI, PowerShell, YAML, CI/CD, and infrastructure lifecycle management
+### `01` · Cloud & Infrastructure Engineer
+**multitms by nstech** · `Sep 2026 — Present`
 
-**Education**: Cloud fundamentals, networking, security, databases, AI, and certification preparation
+```yaml
+environment: [Azure IaaS, Azure PaaS, AKS]
+focus:
+  - Hybrid networking, security, availability and cost governance
+  - Linux and Windows workloads, proxies and load balancers
+  - Infrastructure as Code, incident response and operational changes
+```
 
-## `> career`
+### `02` · Technical Trainer — AWS & Azure
+**Escola SENAI Dr. Celso Charuri / SENAI Sao Paulo** · `2022 — Present`
 
-### Cloud & Infrastructure Engineer
+```yaml
+mission: Make complex cloud concepts practical and accessible
+delivery:
+  - AWS Academy and Microsoft cloud programs
+  - Azure fundamentals and advanced certification preparation
+  - Labs, mentoring, documentation and hands-on training
+```
 
-**multitms by nstech** - September 2026-present
+### `03` · Cloud Architecture & Customer Success
+**Microsoft and Accenture** · `2023 — 2026`
 
-I administer and continuously improve Azure IaaS/PaaS environments, AKS clusters, hybrid networking, security, availability, and cost governance. I also work with Linux and Windows workloads, proxies and load balancers, Infrastructure as Code, incident response, and operational changes.
+```yaml
+role: Trusted technical advisory
+impact:
+  - Azure solution architecture and cloud adoption
+  - Secure, scalable, resilient and cost-aware solutions
+  - Executive and technical stakeholder alignment
+```
 
-### Technical Trainer - AWS & Azure
+### `04` · Infrastructure & Support
+**Kyndryl, Bionexo, HKS Informatica e Solucoes and Grupo Scalina**
 
-**Escola SENAI Dr. Celso Charuri / SENAI Sao Paulo** - 2022-present
+```yaml
+foundation:
+  - Backup and recovery operations
+  - Active Directory and server administration
+  - Networking, virtualization and telecom
+  - IT support and customer-facing incident management
+```
 
-I deliver technical training for AWS and Microsoft cloud programs, including AWS Academy and preparation for Azure fundamentals and advanced exams. My work combines practical labs, certification mentoring, technical documentation, and accessible explanations of complex topics.
-
-### Cloud Architecture & Customer Success
-
-**Microsoft and Accenture** - 2023-2026
-
-I have worked in Azure solution architecture, cloud adoption, customer success, and trusted advisory, helping organizations design secure, scalable, resilient, and cost-aware cloud solutions.
-
-### Infrastructure & Support
-
-**Kyndryl, Bionexo, HKS Informatica e Solucoes, and Grupo Scalina**
-
-My earlier experience covers backup and recovery operations, IT support, Active Directory, server administration, networking, virtualization, telecom, and customer-facing incident management.
-
-## `> certifications`
-
-- AZ-104 - Microsoft Azure Administrator
-- AZ-204 - Developing Solutions for Microsoft Azure
-- AI-900 - Microsoft Azure AI Fundamentals
-- AWS Certified Cloud Practitioner
-- AWS Partner accreditations and academy credentials
-- AWS Academy Cloud Foundations and microservices/CI/CD programs
-
-## `> education`
-
-- **Postgraduate studies:** Architecture of Azure with AI - Anhanguera Educacional
-- **B.Sc. equivalent:** Technologist in Systems Analysis and Development - Anhanguera Educacional
-
-## `> contact`
+## `<github.telemetry />`
 
 <div align="center">
 
-**Building reliable cloud environments and making technology easier to understand.**
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=GuinhoB&show_icons=true&hide_border=true&bg_color=020617&title_color=67e8f9&icon_color=a78bfa&text_color=cbd5e1&ring_color=22d3ee" alt="GuinhoB GitHub statistics" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GuinhoB&layout=compact&hide_border=true&bg_color=020617&title_color=67e8f9&text_color=cbd5e1" alt="Most used languages" />
 
-[![LinkedIn](https://img.shields.io/badge/Let's%20connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/igor-silva-902791b7/)
+</div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:2563eb,100:0f172a" alt="" />
+## `<credentials.registry />`
+
+```text
+[CERT] AZ-104  | Microsoft Azure Administrator
+[CERT] AZ-204  | Developing Solutions for Microsoft Azure
+[CERT] AI-900  | Microsoft Azure AI Fundamentals
+[CERT] AWS     | Certified Cloud Practitioner
+[CERT] AWS    | Partner accreditations and academy credentials
+[LAB]  AWS Academy | Cloud Foundations + Microservices + CI/CD
+```
+
+## `<education.matrix />`
+
+| DEGREE | INSTITUTION |
+| :--- | :--- |
+| **Postgraduate:** Architecture of Azure with AI | Anhanguera Educacional |
+| **B.Sc. equivalent:** Systems Analysis and Development | Anhanguera Educacional |
+
+## `<handshake />`
+
+<div align="center">
+
+### Building reliable cloud environments and making technology easier to understand.
+
+[![Let's connect](https://img.shields.io/badge/LET'S_CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/igor-silva-902791b7/)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:581c87,50:111827,100:020617&animation=twinkling" alt="" />
 
 </div>
