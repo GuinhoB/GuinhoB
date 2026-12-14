@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="210" viewBox="0 0 1200 210" role="img" aria-labelledby="title description">
+  <title id="title">Igor Silva</title>
+  <desc id="description">Cloud and Infrastructure Engineer and Technical Trainer</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#020617"/>
+      <stop offset="0.55" stop-color="#111827"/>
+      <stop offset="1" stop-color="#581c87"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="210" rx="12" fill="url(#background)"/>
+  <path d="M0 209C180 185 280 203 430 210H0Z" fill="#67e8f9" fill-opacity="0.08"/>
+  <path d="M1200 209C1040 190 940 207 790 210H1200Z" fill="#a78bfa" fill-opacity="0.10"/>
+
+  <text x="600" y="94" text-anchor="middle"
+        fill="#67e8f9"
+        font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace"
+        font-size="52"
+        font-weight="700"
+        letter-spacing="7">&lt; Igor Silva /&gt;</text>
+  <text x="600" y="142" text-anchor="middle"
+        fill="#cbd5e1"
+        font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace"
+        font-size="20"
+        letter-spacing="1.5">Cloud + Infrastructure  |  Technical Trainer</text>
+</svg>

@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=210&text=IGOR%20SILVA&fontAlignY=36&desc=Cloud%20%2B%20Infrastructure%20%7C%20Technical%20Trainer&descAlignY=57&color=0:020617,50:111827,100:581c87&fontColor=67e8f9&animation=twinkling" alt="Igor Silva - Cloud and Infrastructure Engineer" />
+  <img src="./assets/profile-header.svg" alt="Igor Silva - Cloud and Infrastructure Engineer" />
 </div>
 
 <div align="center">
