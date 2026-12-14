@@ -1,7 +1,6 @@
 <div align="center">
 
-<!-- Replace with your own banner if desired -->
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=Igor%20Silva&fontAlignY=38&desc=Cloud%20%C2%B7%20Azure%20%C2%B7%20AI%20Agents&descAlignY=58&color=0:0f172a,100:2563eb&fontColor=ffffff&animation=fadeIn" alt="Igor Silva - Cloud, Azure and AI Agents" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=Igor%20Silva&fontAlignY=38&desc=Cloud%20%26%20Infrastructure%20%7C%20Technical%20Trainer&descAlignY=58&color=0:0f172a,100:2563eb&fontColor=ffffff&animation=fadeIn" alt="Igor Silva - Cloud and Infrastructure Engineer" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/igor-silva-902791b7/)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GuinhoB)
@@ -10,59 +9,92 @@
 
 ```text
 $ whoami
-Igor Silva  /  Cloud learner  /  AI builder  /  Lifelong experimenter
+Igor Silva  /  Cloud & Infrastructure Engineer  /  Technical Trainer  /  Brazil
 
-$ current_focus --status
-[■■■■■■■■■■□□□□] Azure fundamentals
-[■■■■■■■■■■■■□□] AI agents and automation
-[■■■■■■■■■■■■■■] Turning knowledge into hands-on labs
+$ current_focus
+[■■■■■■■■■■■■■■■■] Azure infrastructure and cloud operations
+[■■■■■■■■■■■■■■■■] AWS and Microsoft technical training
+[■■■■■■■■■■■■■■■■] AI, automation, and cloud architecture
 ```
 
-## `> about-me`
+## `> profile`
 
-I turn curiosity into technical experiments and real, reproducible learning paths.
+Cloud and infrastructure professional focused on building secure, scalable, and efficient environments across Azure and AWS.
 
-My work explores **Microsoft Azure**, **cloud fundamentals**, and **AI agent systems**—with a bias toward hands-on labs, clear documentation, and projects that help others learn by doing.
+I combine hands-on engineering experience with technical training, helping people and organizations understand complex cloud, networking, security, and AI concepts through practical learning.
 
-- **Now building:** practical AI agent experiments
-- **Now studying:** Azure services, architecture, and fundamentals
-- **Mindset:** understand it, break it, document it, rebuild it
-- **Superpower:** making complex cloud concepts approachable
+- **Engineering:** Azure IaaS/PaaS, AKS, cloud networking, IaC, monitoring, and ITSM
+- **Training:** AWS Academy, Azure fundamentals and advanced certifications
+- **Customer experience:** Architecture guidance, cloud adoption, customer success, and trusted advisory
+- **Languages:** Portuguese and native/bilingual English
 
-## `> tech-stack`
+## `> core-expertise`
 
 <div align="center">
 
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Microsoft Foundry](https://img.shields.io/badge/Microsoft%20Foundry-5C2D91?style=for-the-badge&logo=microsoft&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Markdown](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![AKS](https://img.shields.io/badge/AKS-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Windows Server](https://img.shields.io/badge/Windows%20Server-0078D4?style=for-the-badge&logo=windows&logoColor=white)
 
 </div>
 
-## `> featured-missions`
+**Cloud infrastructure**: Azure, AWS, AKS, virtual networks, hybrid connectivity, load balancing, and firewalls
 
-| Repository | Mission | Tech
-|:--|:--|:--|
-| [<b>AI Agent Foundry</b>](https://github.com/GuinhoB/ai-agent-foundry) | Experiments and class projects exploring AI agent foundations | `AI` `Foundry` |
-| [<b>AZ-900</b>](https://github.com/GuinhoB/AZ-900) | Hands-on Azure Fundamentals study material and exercises | `Azure` `Cloud` |
-| [<b>MTM Labs</b>](https://github.com/GuinhoB/mtm-labs) | Marketplace technical enablement through practical labs | `SaaS` `Kubernetes` `Marketplace` |
+**Operations**: Linux and Windows Server, IIS, NGINX, backup and recovery, incident management, SLAs, and ITSM
 
-## `> github-signals`
+**Automation**: Terraform, Azure CLI, PowerShell, YAML, CI/CD, and infrastructure lifecycle management
 
-<div align="center">
+**Education**: Cloud fundamentals, networking, security, databases, AI, and certification preparation
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=GuinhoB&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" alt="GitHub statistics for GuinhoB" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GuinhoB&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" alt="Most used languages by GuinhoB" />
+## `> career`
 
-</div>
+### Cloud & Infrastructure Engineer
+
+**multitms by nstech** - September 2026-present
+
+I administer and continuously improve Azure IaaS/PaaS environments, AKS clusters, hybrid networking, security, availability, and cost governance. I also work with Linux and Windows workloads, proxies and load balancers, Infrastructure as Code, incident response, and operational changes.
+
+### Technical Trainer - AWS & Azure
+
+**Escola SENAI Dr. Celso Charuri / SENAI Sao Paulo** - 2022-present
+
+I deliver technical training for AWS and Microsoft cloud programs, including AWS Academy and preparation for Azure fundamentals and advanced exams. My work combines practical labs, certification mentoring, technical documentation, and accessible explanations of complex topics.
+
+### Cloud Architecture & Customer Success
+
+**Microsoft and Accenture** - 2023-2026
+
+I have worked in Azure solution architecture, cloud adoption, customer success, and trusted advisory, helping organizations design secure, scalable, resilient, and cost-aware cloud solutions.
+
+### Infrastructure & Support
+
+**Kyndryl, Bionexo, HKS Informatica e Solucoes, and Grupo Scalina**
+
+My earlier experience covers backup and recovery operations, IT support, Active Directory, server administration, networking, virtualization, telecom, and customer-facing incident management.
+
+## `> certifications`
+
+- AZ-104 - Microsoft Azure Administrator
+- AZ-204 - Developing Solutions for Microsoft Azure
+- AI-900 - Microsoft Azure AI Fundamentals
+- AWS Certified Cloud Practitioner
+- AWS Partner accreditations and academy credentials
+- AWS Academy Cloud Foundations and microservices/CI/CD programs
+
+## `> education`
+
+- **Postgraduate studies:** Architecture of Azure with AI - Anhanguera Educacional
+- **B.Sc. equivalent:** Technologist in Systems Analysis and Development - Anhanguera Educacional
 
 ## `> contact`
 
 <div align="center">
 
-**Always curious. Always building. Always learning.**
+**Building reliable cloud environments and making technology easier to understand.**
 
 [![LinkedIn](https://img.shields.io/badge/Let's%20connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/igor-silva-902791b7/)
 
